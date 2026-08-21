@@ -109,6 +109,27 @@ export default function App() {
             </button>
           ))}
         </nav>
+
+        <div className="sidebar-graph">
+          <div className="sidebar-graph-title">Sales by Shop</div>
+          <div className="sidebar-graph-bars">
+            <div className="sidebar-graph-bar-group">
+              <div className="sidebar-graph-bar-label">🏢 Upper</div>
+              <div className="sidebar-graph-bar-track">
+                <div className="sidebar-graph-bar-fill" style={{ width: `${Math.max(8, (upperSales.length / Math.max(1, Math.max(upperSales.length, lowerSales.length))) * 100)}%`, background: "#3b82f6" }} />
+              </div>
+              <div className="sidebar-graph-bar-value">{upperSales.length}</div>
+            </div>
+            <div className="sidebar-graph-bar-group">
+              <div className="sidebar-graph-bar-label">🏬 Lower</div>
+              <div className="sidebar-graph-bar-track">
+                <div className="sidebar-graph-bar-fill" style={{ width: `${Math.max(8, (lowerSales.length / Math.max(1, Math.max(upperSales.length, lowerSales.length))) * 100)}%`, background: "#10b981" }} />
+              </div>
+              <div className="sidebar-graph-bar-value">{lowerSales.length}</div>
+            </div>
+          </div>
+        </div>
+
         <button className="switch-shop" onClick={() => { setShop(null); setMenuOpen(false); }}>🔄 Switch Shop</button>
       </aside>
       {menuOpen && <div className="drawer-overlay" onClick={() => setMenuOpen(false)} />}

@@ -75,6 +75,15 @@ body { margin: 0; font-family: 'DM Sans', 'Segoe UI', sans-serif; }
 .nav-badge { margin-left: auto; background: #ef4444; color: white; border-radius: 99px; font-size: 11px; padding: 1px 7px; font-weight: 700; }
 .switch-shop { background: #1e293b; border: none; color: #94a3b8; border-radius: 8px; padding: 10px 14px; cursor: pointer; font-size: 13px; text-align: left; }
 
+.sidebar-graph { background: #1e293b; border-radius: 10px; padding: 12px; margin-top: 8px; }
+.sidebar-graph-title { color: #94a3b8; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px; }
+.sidebar-graph-bars { display: flex; flex-direction: column; gap: 10px; }
+.sidebar-graph-bar-group { display: flex; align-items: center; gap: 8px; }
+.sidebar-graph-bar-label { color: #cbd5e1; font-size: 11px; width: 44px; flex-shrink: 0; }
+.sidebar-graph-bar-track { flex: 1; background: #334155; border-radius: 4px; height: 8px; overflow: hidden; }
+.sidebar-graph-bar-fill { height: 100%; border-radius: 4px; transition: width 0.5s; }
+.sidebar-graph-bar-value { color: #f8fafc; font-size: 11px; font-weight: 700; width: 20px; text-align: right; flex-shrink: 0; }
+
 .drawer-overlay { display: none; }
 
 .main { flex: 1; overflow: auto; position: relative; padding-bottom: 0; }
